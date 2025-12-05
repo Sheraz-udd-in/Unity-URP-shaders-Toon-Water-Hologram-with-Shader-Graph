@@ -1,0 +1,136 @@
+{
+    "m_SGVersion": 3,
+    "m_Type": "UnityEditor.ShaderGraph.GraphData",
+    "m_ObjectId": "toonshader001",
+    "m_Properties": [
+        {
+            "m_Id": "prop_basecolor",
+            "m_DisplayName": "Base Color",
+            "m_DefaultReferenceName": "_BaseColor",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "m_Id": "prop_shadowcolor",
+            "m_DisplayName": "Shadow Color",
+            "m_DefaultReferenceName": "_ShadowColor",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": {
+                "r": 0.3,
+                "g": 0.3,
+                "b": 0.3,
+                "a": 1.0
+            }
+        },
+        {
+            "m_Id": "prop_rimcolor",
+            "m_DisplayName": "Rim Color",
+            "m_DefaultReferenceName": "_RimColor",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "m_Id": "prop_shadowsteps",
+            "m_DisplayName": "Shadow Steps",
+            "m_DefaultReferenceName": "_ShadowSteps",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 3.0,
+            "m_RangeValues": {
+                "x": 1.0,
+                "y": 10.0
+            }
+        },
+        {
+            "m_Id": "prop_rimpower",
+            "m_DisplayName": "Rim Power",
+            "m_DefaultReferenceName": "_RimPower",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 4.0,
+            "m_RangeValues": {
+                "x": 1.0,
+                "y": 10.0
+            }
+        },
+        {
+            "m_Id": "prop_rimintensity",
+            "m_DisplayName": "Rim Intensity",
+            "m_DefaultReferenceName": "_RimIntensity",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 1.0,
+            "m_RangeValues": {
+                "x": 0.0,
+                "y": 2.0
+            }
+        }
+    ],
+    "m_Keywords": [],
+    "m_Dropdowns": [],
+    "m_CategoryData": [
+        {
+            "m_Id": "cat_toonlighting",
+            "m_Name": "Toon Lighting"
+        },
+        {
+            "m_Id": "cat_rimlight",
+            "m_Name": "Rim Light"
+        }
+    ],
+    "m_Nodes": [],
+    "m_GroupDatas": [],
+    "m_StickyNoteDatas": [
+        {
+            "m_Title": "TOON SHADER",
+            "m_Content": "Non-photorealistic rendering with quantized lighting bands and rim highlights.\n\nFeatures:\n- Hard-edged shadows (cel-shaded)\n- Adjustable shadow steps (1-10)\n- Rim lighting for silhouette\n- URP compatible",
+            "m_TextSize": 0,
+            "m_Theme": 0,
+            "m_Position": {
+                "x": -600.0,
+                "y": -200.0
+            },
+            "m_Width": 300.0,
+            "m_Height": 200.0
+        }
+    ],
+    "m_Edges": [],
+    "m_VertexContext": {
+        "m_Position": {
+            "x": 0.0,
+            "y": 0.0
+        },
+        "m_Blocks": []
+    },
+    "m_FragmentContext": {
+        "m_Position": {
+            "x": 0.0,
+            "y": 200.0
+        },
+        "m_Blocks": []
+    },
+    "m_PreviewData": {
+        "serializedMesh": {
+            "m_SerializedMesh": "{\"mesh\":{\"instanceID\":0}}",
+            "m_Guid": ""
+        }
+    },
+    "m_Path": "Shader Graphs",
+    "m_GraphPrecision": 0,
+    "m_PreviewMode": 2,
+    "m_OutputNode": {
+        "m_Id": ""
+    },
+    "m_ActiveTargets": [
+        {
+            "m_Id": "urp_lit_target"
+        }
+    ]
+}

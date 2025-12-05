@@ -1,0 +1,156 @@
+{
+    "m_SGVersion": 3,
+    "m_Type": "UnityEditor.ShaderGraph.GraphData",
+    "m_ObjectId": "holoshader001",
+    "m_Properties": [
+        {
+            "m_Id": "prop_basecolor",
+            "m_DisplayName": "Base Color",
+            "m_DefaultReferenceName": "_BaseColor",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": {
+                "r": 0.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "m_Id": "prop_scanspeed",
+            "m_DisplayName": "Scan Speed",
+            "m_DefaultReferenceName": "_ScanSpeed",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 2.0,
+            "m_RangeValues": {
+                "x": 0.0,
+                "y": 10.0
+            }
+        },
+        {
+            "m_Id": "prop_scandensity",
+            "m_DisplayName": "Scan Line Density",
+            "m_DefaultReferenceName": "_ScanLineDensity",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 20.0,
+            "m_RangeValues": {
+                "x": 5.0,
+                "y": 50.0
+            }
+        },
+        {
+            "m_Id": "prop_distortion",
+            "m_DisplayName": "Distortion Intensity",
+            "m_DefaultReferenceName": "_DistortionIntensity",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 0.02,
+            "m_RangeValues": {
+                "x": 0.0,
+                "y": 0.1
+            }
+        },
+        {
+            "m_Id": "prop_opacity",
+            "m_DisplayName": "Opacity",
+            "m_DefaultReferenceName": "_Opacity",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 0.5,
+            "m_RangeValues": {
+                "x": 0.0,
+                "y": 1.0
+            }
+        },
+        {
+            "m_Id": "prop_fresnelpower",
+            "m_DisplayName": "Fresnel Power",
+            "m_DefaultReferenceName": "_FresnelPower",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 3.0,
+            "m_RangeValues": {
+                "x": 1.0,
+                "y": 10.0
+            }
+        },
+        {
+            "m_Id": "prop_glowintensity",
+            "m_DisplayName": "Glow Intensity",
+            "m_DefaultReferenceName": "_GlowIntensity",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 2.0,
+            "m_RangeValues": {
+                "x": 0.0,
+                "y": 5.0
+            }
+        },
+        {
+            "m_Id": "prop_flicker",
+            "m_DisplayName": "Flicker Speed",
+            "m_DefaultReferenceName": "_FlickerSpeed",
+            "m_OverrideReferenceName": "",
+            "m_DefaultValue": 5.0,
+            "m_RangeValues": {
+                "x": 0.0,
+                "y": 20.0
+            }
+        }
+    ],
+    "m_Keywords": [],
+    "m_Dropdowns": [],
+    "m_CategoryData": [
+        {
+            "m_Id": "cat_scanlines",
+            "m_Name": "Scan Lines"
+        },
+        {
+            "m_Id": "cat_hologram",
+            "m_Name": "Hologram Effect"
+        }
+    ],
+    "m_Nodes": [],
+    "m_GroupDatas": [],
+    "m_StickyNoteDatas": [
+        {
+            "m_Title": "HOLOGRAM SHADER",
+            "m_Content": "Sci-fi hologram effect with scan lines and edge glow.\n\nFeatures:\n- Animated scan lines\n- Vertical distortion\n- Fresnel edge glow\n- Optional flicker effect\n- Transparency\n- Adjustable intensity",
+            "m_TextSize": 0,
+            "m_Theme": 2,
+            "m_Position": {
+                "x": -600.0,
+                "y": -200.0
+            },
+            "m_Width": 300.0,
+            "m_Height": 200.0
+        }
+    ],
+    "m_Edges": [],
+    "m_VertexContext": {
+        "m_Position": {
+            "x": 0.0,
+            "y": 0.0
+        },
+        "m_Blocks": []
+    },
+    "m_FragmentContext": {
+        "m_Position": {
+            "x": 0.0,
+            "y": 200.0
+        },
+        "m_Blocks": []
+    },
+    "m_PreviewData": {
+        "serializedMesh": {
+            "m_SerializedMesh": "{\"mesh\":{\"instanceID\":0}}",
+            "m_Guid": ""
+        }
+    },
+    "m_Path": "Shader Graphs",
+    "m_GraphPrecision": 0,
+    "m_PreviewMode": 2,
+    "m_OutputNode": {
+        "m_Id": ""
+    },
+    "m_ActiveTargets": [
+        {
+            "m_Id": "urp_unlit_target"
+        }
+    ]
+}
